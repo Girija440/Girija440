@@ -8,7 +8,7 @@
 
   <!-- Wide Moonlit Rooftop Cyber-Cat Banner -->
   <img
-    src="./assets/images/cyber-cat-banner.svg"
+    src="./assets/images/cyber-cat-banner.png"
     width="100%"
     alt="GIRIJA B — Information Technology Student | Midnight Cyber-Cat Rooftop Banner"
   />
