@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Midnight Cat Footer">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="45%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 32 Q 300 6 600 32 T 1200 24 L 1200 100 L 0 100 Z" fill="url(#footerGrad)"/>
+  <path d="M0 32 Q 300 6 600 32 T 1200 24" fill="none" stroke="#D6B878" stroke-opacity="0.65" stroke-width="1.4"/>
+  <circle cx="180" cy="64" r="1.4" fill="#D6B878" fill-opacity="0.5"/>
+  <circle cx="600" cy="68" r="1.6" fill="#D6B878" fill-opacity="0.7"/>
+  <circle cx="1020" cy="58" r="1.4" fill="#D6B878" fill-opacity="0.5"/>
+</svg>

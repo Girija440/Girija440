@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Girija B — Information Technology Student">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080808"/>
+      <stop offset="55%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#242424"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D6B878" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#D6B878" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#D6B878" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#D6B878" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D6B878" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D6B878" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#D6B878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Midnight background -->
+  <rect width="1200" height="260" rx="14" fill="url(#bgGrad)"/>
+  <rect x="8" y="8" width="1184" height="244" rx="10" fill="none" stroke="#D6B878" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Subtle moon glow top-right -->
+  <circle cx="1060" cy="72" r="76" fill="url(#moonGlow)"/>
+  <path d="M1066 40 A30 30 0 1 0 1094 86 A24 24 0 1 1 1066 40 Z" fill="#D6B878" fill-opacity="0.82"/>
+
+  <!-- Subtle constellation stars -->
+  <path d="M140 52 L142.5 58.5 L149 61 L142.5 63.5 L140 70 L137.5 63.5 L131 61 L137.5 58.5 Z" fill="#D6B878" fill-opacity="0.75"/>
+  <path d="M210 185 L211.8 190 L217 191.8 L211.8 193.6 L210 198.6 L208.2 193.6 L203 191.8 L208.2 190 Z" fill="#D6B878" fill-opacity="0.45"/>
+  <path d="M980 175 L982 180.5 L987.5 182.5 L982 184.5 L980 190 L978 184.5 L972.5 182.5 L978 180.5 Z" fill="#D6B878" fill-opacity="0.55"/>
+  <circle cx="190" cy="82" r="1.5" fill="#F5F5F5" fill-opacity="0.45"/>
+  <circle cx="295" cy="46" r="1.2" fill="#D6B878" fill-opacity="0.5"/>
+  <circle cx="910" cy="54" r="1.5" fill="#F5F5F5" fill-opacity="0.4"/>
+  <circle cx="1010" cy="112" r="1.2" fill="#D6B878" fill-opacity="0.6"/>
+  <circle cx="1118" cy="148" r="1.5" fill="#F5F5F5" fill-opacity="0.35"/>
+
+  <!-- Top-left minimal cat ears silhouette accent -->
+  <path d="M92 188 C92 162, 102 150, 108 144 L106 124 L120 136 C126 134, 134 134, 140 136 L154 124 L152 144 C158 150, 168 162, 168 188 Z" fill="#080808" stroke="#D6B878" stroke-opacity="0.45" stroke-width="1.2"/>
+  <ellipse cx="121" cy="162" rx="4.5" ry="2.6" fill="#D6B878"/>
+  <ellipse cx="139" cy="162" rx="4.5" ry="2.6" fill="#D6B878"/>
+
+  <!-- Centered typography -->
+  <text x="600" y="114" text-anchor="middle" fill="#D6B878" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="10">GIRIJA B</text>
+
+  <!-- Thin gold divider with center diamond -->
+  <line x1="340" y1="138" x2="860" y2="138" stroke="url(#goldLine)" stroke-width="1.2"/>
+  <polygon points="600,133 605,138 600,143 595,138" fill="#D6B878"/>
+
+  <text x="600" y="172" text-anchor="middle" fill="#F5F5F5" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" letter-spacing="5">INFORMATION TECHNOLOGY STUDENT</text>
+
+  <!-- Subtle bottom wave -->
+  <path d="M0 232 Q 300 212 600 232 T 1200 224 L 1200 260 L 0 260 Z" fill="#080808" fill-opacity="0.55"/>
+  <path d="M0 232 Q 300 212 600 232 T 1200 224" fill="none" stroke="#D6B878" stroke-opacity="0.3" stroke-width="1"/>
+</svg>

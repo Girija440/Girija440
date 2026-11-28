@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="Midnight black cat with golden eyes and crescent moon">
+  <defs>
+    <radialGradient id="medallionBg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="58%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#080808"/>
+    </radialGradient>
+    <radialGradient id="goldEyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F6E3B4"/>
+      <stop offset="60%" stop-color="#D6B878"/>
+      <stop offset="100%" stop-color="#B08E4A"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Circular Medallion -->
+  <circle cx="90" cy="90" r="84" fill="url(#medallionBg)" stroke="#D6B878" stroke-width="2"/>
+  <circle cx="90" cy="90" r="78" fill="none" stroke="#D6B878" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- Moon behind cat -->
+  <path d="M116 28 A34 34 0 1 0 146 76 A27 27 0 1 1 116 28 Z" fill="#D6B878" fill-opacity="0.9"/>
+
+  <!-- Celestial Stars -->
+  <path d="M44 46 L46 51.5 L51.5 53.5 L46 55.5 L44 61 L42 55.5 L36.5 53.5 L42 51.5 Z" fill="#D6B878"/>
+  <path d="M138 96 L139.5 100 L143.5 101.5 L139.5 103 L138 107 L136.5 103 L132.5 101.5 L136.5 100 Z" fill="#D6B878" fill-opacity="0.75"/>
+  <circle cx="62" cy="36" r="1.6" fill="#F5F5F5" fill-opacity="0.6"/>
+  <circle cx="34" cy="86" r="1.4" fill="#D6B878" fill-opacity="0.55"/>
+
+  <!-- Curled Tail -->
+  <path d="M118 148 C144 146, 152 126, 142 114 C136 107, 129 112, 133 118 C138 125, 134 136, 118 138" fill="none" stroke="#080808" stroke-width="10" stroke-linecap="round"/>
+  <path d="M118 148 C144 146, 152 126, 142 114 C136 107, 129 112, 133 118 C138 125, 134 136, 118 138" fill="none" stroke="#D6B878" stroke-opacity="0.35" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Cat Body -->
+  <path d="M58 152 C56 124, 66 102, 90 102 C114 102, 124 124, 122 152 Z" fill="#080808" stroke="#D6B878" stroke-opacity="0.45" stroke-width="1.3"/>
+
+  <!-- Cat Head & Ears -->
+  <path d="M58 84 L54 48 L76 64 C81 62, 85 61, 90 61 C95 61, 99 62, 104 64 L126 48 L122 84 C126 94, 122 108, 110 114 C104 117, 97 119, 90 119 C83 119, 76 117, 70 114 C58 108, 54 94, 58 84 Z" fill="#080808" stroke="#D6B878" stroke-opacity="0.55" stroke-width="1.4"/>
+
+  <!-- Inner Ear Highlights -->
+  <polygon points="61,74 60,57 73,67" fill="#242424"/>
+  <polygon points="119,74 120,57 107,67" fill="#242424"/>
+
+  <!-- Luminous Golden Cat Eyes -->
+  <path d="M68 88 Q75 81 83 87 Q76 94 68 88 Z" fill="url(#goldEyeGlow)"/>
+  <path d="M112 88 Q105 81 97 87 Q104 94 112 88 Z" fill="url(#goldEyeGlow)"/>
+
+  <!-- Vertical Pupils & Specular Catchlights -->
+  <ellipse cx="75.5" cy="87.5" rx="1.6" ry="3.8" fill="#080808"/>
+  <ellipse cx="104.5" cy="87.5" rx="1.6" ry="3.8" fill="#080808"/>
+  <circle cx="73.5" cy="86" r="1" fill="#F5F5F5"/>
+  <circle cx="102.5" cy="86" r="1" fill="#F5F5F5"/>
+
+  <!-- Minimalist Nose & Whiskers -->
+  <polygon points="90,99 87,96 93,96" fill="#D6B878" fill-opacity="0.75"/>
+  <line x1="65" y1="98" x2="46" y2="95" stroke="#A0A0A0" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="65" y1="102" x2="47" y2="104" stroke="#A0A0A0" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="115" y1="98" x2="134" y2="95" stroke="#A0A0A0" stroke-opacity="0.45" stroke-width="1"/>
+  <line x1="115" y1="102" x2="133" y2="104" stroke="#A0A0A0" stroke-opacity="0.45" stroke-width="1"/>
+</svg>
