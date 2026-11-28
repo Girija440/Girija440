@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Girija B — Information Technology Student | Cyber-Cat Rooftop Banner">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="52%" stop-color="#0D0D12"/>
+      <stop offset="100%" stop-color="#241333"/>
+    </linearGradient>
+    <radialGradient id="moonAura" cx="76%" cy="28%" r="34%">
+      <stop offset="0%" stop-color="#B68CFF" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cityGlow" cx="72%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#241333" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B68CFF"/>
+      <stop offset="65%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#241333"/>
+    </linearGradient>
+    <linearGradient id="lavLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B68CFF" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rooftopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14111D"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F3ECFF"/>
+      <stop offset="45%" stop-color="#B68CFF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Pure Black & Cyber Night Background -->
+  <rect width="1200" height="340" rx="14" fill="url(#skyGrad)"/>
+  <rect width="1200" height="340" rx="14" fill="url(#moonAura)"/>
+  <rect width="1200" height="340" rx="14" fill="url(#cityGlow)"/>
+
+  <!-- Subtle Hairline Cyber Frame -->
+  <rect x="8" y="8" width="1184" height="324" rx="10" fill="none" stroke="#8B5CF6" stroke-opacity="0.32" stroke-width="1"/>
+  <path d="M24 8 L8 8 L8 24 M1176 8 L1192 8 L1192 24 M24 332 L8 332 L8 316 M1176 332 L1192 332 L1192 316" fill="none" stroke="#B68CFF" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Subtle Lavender Stars -->
+  <path d="M560 54 L562 60 L568 62 L562 64 L560 70 L558 64 L552 62 L558 60 Z" fill="#B68CFF" fill-opacity="0.8"/>
+  <path d="M740 44 L741.5 48.5 L746 50 L741.5 51.5 L740 56 L738.5 51.5 L734 50 L738.5 48.5 Z" fill="#B68CFF" fill-opacity="0.6"/>
+  <path d="M1078 58 L1080 64 L1086 66 L1080 68 L1078 74 L1076 68 L1070 66 L1076 64 Z" fill="#B68CFF" fill-opacity="0.75"/>
+  <circle cx="485" cy="96" r="1.4" fill="#FFFFFF" fill-opacity="0.5"/>
+  <circle cx="655" cy="72" r="1.2" fill="#B68CFF" fill-opacity="0.7"/>
+  <circle cx="812" cy="92" r="1.5" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="1015" cy="110" r="1.2" fill="#B68CFF" fill-opacity="0.6"/>
+  <circle cx="1126" cy="128" r="1.4" fill="#FFFFFF" fill-opacity="0.4"/>
+  <circle cx="82" cy="48" r="1.2" fill="#B68CFF" fill-opacity="0.5"/>
+
+  <!-- Crescent Moon Behind Cat -->
+  <path d="M908 42 A54 54 0 1 0 964 128 A44 44 0 1 1 908 42 Z" fill="#B68CFF" fill-opacity="0.88" filter="url(#softGlow)"/>
+
+  <!-- Dark Moonlit Distant City Skyline -->
+  <g fill="#0A0910" stroke="#241333" stroke-width="0.8">
+    <rect x="470" y="226" width="38" height="114"/>
+    <rect x="514" y="198" width="44" height="142"/>
+    <rect x="564" y="216" width="34" height="124"/>
+    <rect x="606" y="176" width="52" height="164"/>
+    <rect x="628" y="156" width="8" height="20"/>
+    <rect x="666" y="206" width="42" height="134"/>
+    <rect x="716" y="182" width="56" height="158"/>
+    <rect x="780" y="210" width="38" height="130"/>
+    <rect x="826" y="168" width="50" height="172"/>
+    <rect x="980" y="190" width="46" height="150"/>
+    <rect x="1034" y="164" width="54" height="176"/>
+    <rect x="1058" y="144" width="6" height="20"/>
+    <rect x="1096" y="202" width="48" height="138"/>
+    <rect x="1150" y="220" width="50" height="120"/>
+  </g>
+
+  <!-- Subtle Lit Cyber City Windows -->
+  <g fill="#8B5CF6" fill-opacity="0.42">
+    <rect x="524" y="214" width="6" height="2"/>
+    <rect x="536" y="214" width="6" height="2"/>
+    <rect x="524" y="224" width="6" height="2"/>
+    <rect x="618" y="192" width="8" height="2"/>
+    <rect x="634" y="192" width="8" height="2"/>
+    <rect x="618" y="204" width="8" height="2"/>
+    <rect x="728" y="198" width="10" height="2"/>
+    <rect x="744" y="208" width="10" height="2"/>
+    <rect x="838" y="184" width="8" height="2"/>
+    <rect x="854" y="196" width="8" height="2"/>
+    <rect x="1046" y="182" width="8" height="2"/>
+    <rect x="1062" y="192" width="8" height="2"/>
+    <rect x="1108" y="216" width="8" height="2"/>
+  </g>
+
+  <!-- Foreground Dark Rooftop Ledge -->
+  <path d="M520 340 L578 274 L1200 274 L1200 340 Z" fill="url(#rooftopGrad)"/>
+  <line x1="578" y1="274" x2="1200" y2="274" stroke="#B68CFF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="598" y="286" width="590" height="2" fill="#241333"/>
+
+  <!-- Sleek Confident Black Cat Perched on Rooftop -->
+  <!-- Curled sweeping tail -->
+  <path d="M966 272 C1022 272, 1054 252, 1062 228 C1068 208, 1052 198, 1044 210 C1037 221, 1040 248, 976 260" fill="none" stroke="#050507" stroke-width="13" stroke-linecap="round"/>
+  <path d="M966 272 C1022 272, 1054 252, 1062 228 C1068 208, 1052 198, 1044 210" fill="none" stroke="url(#rimLight)" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Cat Seated Torso, Haunches & Forelegs -->
+  <path d="M890 274 C888 242, 896 206, 906 184 C912 170, 910 156, 912 146 L944 146 C954 166, 968 192, 974 224 C978 246, 976 262, 974 274 Z" fill="#050507"/>
+  <!-- Foreleg silhouette & subtle rim highlight -->
+  <path d="M896 274 C896 244, 902 212, 910 186 C915 170, 914 158, 914 148" fill="none" stroke="url(#rimLight)" stroke-opacity="0.8" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M944 148 C956 170, 968 198, 974 228 C977 246, 976 260, 974 274" fill="none" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M926 274 L924 212" fill="none" stroke="#241333" stroke-width="1.2"/>
+
+  <!-- Cat Head, Sharp Pointed Ears & Cheekbone -->
+  <path d="M898 134 L890 96 L916 114 C922 111, 932 111, 938 114 L962 94 L958 132 C963 142, 960 156, 948 164 C941 169, 934 171, 926 171 C916 171, 906 166, 900 158 C894 150, 894 142, 898 134 Z" fill="#050507" stroke="url(#rimLight)" stroke-opacity="0.88" stroke-width="1.5"/>
+
+  <!-- Inner Ear Shadows -->
+  <polygon points="899,124 896,105 911,116" fill="#241333"/>
+  <polygon points="955,123 957,104 943,115" fill="#241333"/>
+
+  <!-- Striking Glowing Lavender-Violet Eyes -->
+  <path d="M904 138 Q912 130 921 137 Q913 144 904 138 Z" fill="url(#eyeGlow)" filter="url(#softGlow)"/>
+  <path d="M950 138 Q942 130 933 137 Q941 144 950 138 Z" fill="url(#eyeGlow)" filter="url(#softGlow)"/>
+  <ellipse cx="912.5" cy="137.5" rx="1.3" ry="3.4" fill="#050507"/>
+  <ellipse cx="941.5" cy="137.5" rx="1.3" ry="3.4" fill="#050507"/>
+  <circle cx="910.8" cy="136" r="0.9" fill="#FFFFFF"/>
+  <circle cx="939.8" cy="136" r="0.9" fill="#FFFFFF"/>
+
+  <!-- Left Typography Block -->
+  <text x="68" y="106" fill="#8B5CF6" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="4">// MIDNIGHT CYBER-CAT PROFILE</text>
+  <text x="66" y="168" fill="#FFFFFF" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="56" font-weight="700" letter-spacing="8">GIRIJA B</text>
+
+  <!-- Thin Neon Lavender Line -->
+  <line x1="68" y1="190" x2="470" y2="190" stroke="url(#lavLine)" stroke-width="1.5"/>
+  <polygon points="68,186 72,190 68,194 64,190" fill="#B68CFF"/>
+
+  <text x="68" y="224" fill="#B68CFF" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15.5" font-weight="600" letter-spacing="4">INFORMATION TECHNOLOGY STUDENT</text>
+  <text x="68" y="258" fill="#9CA3AF" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" letter-spacing="1.2">Rajalakshmi Engineering College · Tamil Nadu, India</text>
+</svg>
