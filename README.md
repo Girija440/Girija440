@@ -8,7 +8,7 @@
 
   <!-- Wide Moonlit Rooftop Cyber-Cat Banner -->
   <img
-    src="./assets/images/cyber-cat-banner.png"
+    src="./assets/images/cyber-cat-banner.svg"
     width="100%"
     alt="GIRIJA B — Information Technology Student | Midnight Cyber-Cat Rooftop Banner"
   />
@@ -262,7 +262,7 @@ Hello! I'm Girija, an Information Technology student who enjoys coding, solving 
       <strong>NPTEL — Introduction to Internet of Things</strong><br />
       <sub><code>Achievement:</code> <strong>Elite + Silver Certification</strong> &nbsp;·&nbsp; <code>Year:</code> <strong>2026</strong></sub>
       <br /><br />
-      <a href="https://drive.google.com/file/d/1yhfN9-GgYDjsMMvTXjK7iZdYmbH6imG7/view?usp=sharing">
+      <a href="https://drive.google.com/drive/u/0/home">
         <img src="https://img.shields.io/badge/Certificate-View%20Credential-241333?style=flat-square&labelColor=050507" alt="View NPTEL Certificate" />
       </a>
     </td>
